@@ -1,0 +1,272 @@
+[
+  {
+    "title": "The ₹499 Pizza Bill Mystery",
+    "shortHook": "The split was neat. The payment screenshot was not.",
+    "category": "Who didn’t pay?",
+    "difficulty": "easy",
+    "culpritMotive": "Wanted free pizza after ordering extra toppings.",
+    "coreClue": "Their payment card timestamp is two minutes before the final bill arrived.",
+    "resultFlavorText": "Bro got exposed by a timestamp."
+  },
+  {
+    "title": "Who Leaked the Party Location?",
+    "shortHook": "A private rooftop plan reached the one person nobody invited.",
+    "category": "Who leaked the plan?",
+    "difficulty": "medium",
+    "culpritMotive": "Wanted credit for organizing the scene.",
+    "coreClue": "Their screenshot crop still shows the location pin preview.",
+    "resultFlavorText": "Case closed. Drama survived."
+  },
+  {
+    "title": "The Deleted Goodnight Message",
+    "shortHook": "Someone deleted a message, but the reply stayed loyal.",
+    "category": "Who deleted the message?",
+    "difficulty": "medium",
+    "culpritMotive": "Sent a late-night excuse in the wrong chat.",
+    "coreClue": "The reply quotes a sentence only the deleted message could contain.",
+    "resultFlavorText": "Receipts are undefeated."
+  },
+  {
+    "title": "The Group Project Copycat",
+    "shortHook": "Two submissions used the same typo. Suspiciously exact.",
+    "category": "Who copied the assignment?",
+    "difficulty": "hard",
+    "culpritMotive": "Panicked before deadline and copied the shared draft.",
+    "coreClue": "Their message repeats the same auto-correct typo from the draft.",
+    "resultFlavorText": "Certified Screenshot Lawyer."
+  },
+  {
+    "title": "The Last Slice Crime",
+    "shortHook": "One slice vanished during a very loud denial phase.",
+    "category": "Who ate the last slice?",
+    "difficulty": "easy",
+    "culpritMotive": "Wanted the last slice but did not want the roast session.",
+    "coreClue": "Their selfie card shows the empty plate reflection.",
+    "resultFlavorText": "Low-key delicious evidence."
+  },
+  {
+    "title": "The Fake Low Battery Excuse",
+    "shortHook": "They claimed 1%. Their screenshot said otherwise.",
+    "category": "Who lied about sleeping?",
+    "difficulty": "medium",
+    "culpritMotive": "Avoided the group call while watching the drama unfold.",
+    "coreClue": "The screenshot overlay shows 78% battery after the excuse.",
+    "resultFlavorText": "This excuse has low battery energy."
+  },
+  {
+    "title": "The Birthday Surprise Leak",
+    "shortHook": "The surprise survived two days and died in one forwarded screenshot.",
+    "category": "Who ruined the surprise?",
+    "difficulty": "hard",
+    "culpritMotive": "Wanted the birthday person to think they planned it.",
+    "coreClue": "Their forwarded card exposes the hidden cake poll.",
+    "resultFlavorText": "Party plan repaired. Ego pending."
+  },
+  {
+    "title": "The Screenshot Sent to Wrong Group",
+    "shortHook": "One screenshot landed where it absolutely should not have.",
+    "category": "Who sent screenshot to wrong person?",
+    "difficulty": "medium",
+    "culpritMotive": "Tried to gossip privately and posted publicly.",
+    "coreClue": "Their apology references a crop only they shared.",
+    "resultFlavorText": "Forwarding privileges revoked."
+  },
+  {
+    "title": "The Coupon Thief",
+    "shortHook": "A saved coupon disappeared right before checkout.",
+    "category": "Who used someone else’s coupon?",
+    "difficulty": "medium",
+    "culpritMotive": "Wanted the discount without admitting they used it.",
+    "coreClue": "Their order card shows the exact hidden coupon suffix.",
+    "resultFlavorText": "Discount found. Dignity missing."
+  },
+  {
+    "title": "The Fake “I’m Outside” Message",
+    "shortHook": "They said they were downstairs. The timestamp said they were not.",
+    "category": "Who lied about reaching home?",
+    "difficulty": "easy",
+    "culpritMotive": "Wanted everyone to wait while they were still getting ready.",
+    "coreClue": "Their cab screenshot starts after the outside message.",
+    "resultFlavorText": "GPS has entered the chat."
+  },
+  {
+    "title": "The Muted Group Drama",
+    "shortHook": "Someone missed every plan but reacted to every meme.",
+    "category": "Who muted the group?",
+    "difficulty": "medium",
+    "culpritMotive": "Muted plans, unmuted gossip.",
+    "coreClue": "Their reaction appears before they claim to have opened the chat.",
+    "resultFlavorText": "Selective notifications, selected suspect."
+  },
+  {
+    "title": "The Extra Cheese Denial",
+    "shortHook": "The bill had extra cheese. Nobody had extra honesty.",
+    "category": "Who ordered extra food and denied it?",
+    "difficulty": "easy",
+    "culpritMotive": "Added extras and hoped the split would hide it.",
+    "coreClue": "Their order initials are printed beside the add-on.",
+    "resultFlavorText": "Cheese tax collected."
+  },
+  {
+    "title": "The “I Was Sleeping” Lie",
+    "shortHook": "Sleeping people rarely vote in polls.",
+    "category": "Who lied about sleeping?",
+    "difficulty": "medium",
+    "culpritMotive": "Dodged the plan but kept checking reactions.",
+    "coreClue": "Their poll vote appears during the claimed sleep window.",
+    "resultFlavorText": "Dreams do not tap polls."
+  },
+  {
+    "title": "The Poll Manipulation Case",
+    "shortHook": "The plan changed after one very convenient vote swing.",
+    "category": "Who changed the group name?",
+    "difficulty": "hard",
+    "culpritMotive": "Wanted the group to pick their favorite spot.",
+    "coreClue": "Their message reveals they knew the hidden poll result early.",
+    "resultFlavorText": "Democracy needed a detective."
+  },
+  {
+    "title": "The Fake Payment Screenshot",
+    "shortHook": "The amount was correct. The receipt ID was recycled.",
+    "category": "Who didn’t pay?",
+    "difficulty": "savage",
+    "culpritMotive": "Reused an old screenshot to avoid paying today.",
+    "coreClue": "The transaction ID matches a previous snack split.",
+    "resultFlavorText": "Receipt King behavior."
+  },
+  {
+    "title": "The Secret Story Viewer",
+    "shortHook": "A private story got discussed by someone who never saw it.",
+    "category": "Who posted the private story?",
+    "difficulty": "hard",
+    "culpritMotive": "Shared a private post to prove they were in the inner circle.",
+    "coreClue": "Their reaction references a sticker not visible in the public crop.",
+    "resultFlavorText": "Private means private, bestie."
+  },
+  {
+    "title": "The Late Assignment Excuse",
+    "shortHook": "The file was allegedly corrupted. The chat history was not.",
+    "category": "Who copied the assignment?",
+    "difficulty": "medium",
+    "culpritMotive": "Needed extra time after ignoring the group doc.",
+    "coreClue": "Their screenshot shows the file saved after the deadline.",
+    "resultFlavorText": "Deadline drama neutralized."
+  },
+  {
+    "title": "The Vanished Voice Note",
+    "shortHook": "The voice note vanished, but the transcript preview snitched.",
+    "category": "Who deleted the message?",
+    "difficulty": "hard",
+    "culpritMotive": "Tried to erase an accidental confession.",
+    "coreClue": "The transcript preview contradicts their clean-up story.",
+    "resultFlavorText": "Audio deleted. Evidence stayed."
+  },
+  {
+    "title": "The Plan Cancelled Too Fast",
+    "shortHook": "The cancellation came before the excuse could possibly happen.",
+    "category": "Who cancelled at the last minute?",
+    "difficulty": "medium",
+    "culpritMotive": "Wanted the plan cancelled without being blamed.",
+    "coreClue": "Their cancellation message lands before the claimed emergency call.",
+    "resultFlavorText": "Timeline did the heavy lifting."
+  },
+  {
+    "title": "The Suspicious Reaction",
+    "shortHook": "One emoji reaction arrived before the message was visible.",
+    "category": "Who faked being offline?",
+    "difficulty": "medium",
+    "culpritMotive": "Pretended to be offline while monitoring the group.",
+    "coreClue": "Their reaction timestamp is earlier than their offline excuse.",
+    "resultFlavorText": "Offline but emotionally online."
+  },
+  {
+    "title": "The Food Order Split Scam",
+    "shortHook": "Someone rounded up everyone except themselves.",
+    "category": "Who ordered extra food and denied it?",
+    "difficulty": "hard",
+    "culpritMotive": "Pushed their add-ons into the shared split.",
+    "coreClue": "Their item total is missing from their own payment message.",
+    "resultFlavorText": "Math exposed the main character."
+  },
+  {
+    "title": "The Fake Attendance Screenshot",
+    "shortHook": "They said they attended. The screenshot forgot the date.",
+    "category": "Who lied about reaching home?",
+    "difficulty": "savage",
+    "culpritMotive": "Wanted attendance credit without joining.",
+    "coreClue": "The attendance card date belongs to last week.",
+    "resultFlavorText": "Old screenshot, fresh consequences."
+  },
+  {
+    "title": "The Hidden Reply Clue",
+    "shortHook": "A reply preview kept the part everyone tried to ignore.",
+    "category": "Who started the rumor?",
+    "difficulty": "hard",
+    "culpritMotive": "Started gossip and later pretended to be shocked.",
+    "coreClue": "The hidden reply shows their original wording.",
+    "resultFlavorText": "Rumor pipeline shut down."
+  },
+  {
+    "title": "The Wrong Timestamp",
+    "shortHook": "One message was edited by time itself. Almost.",
+    "category": "Who lied about sleeping?",
+    "difficulty": "easy",
+    "culpritMotive": "Backdated their excuse hoping nobody would zoom in.",
+    "coreClue": "Their screenshot uses a 24-hour time format no one else has.",
+    "resultFlavorText": "Timestamp terror unlocked."
+  },
+  {
+    "title": "The Auto-Correct Betrayal",
+    "shortHook": "A typo betrayed the person pretending to quote someone else.",
+    "category": "Who took credit?",
+    "difficulty": "medium",
+    "culpritMotive": "Claimed another person's idea as their own.",
+    "coreClue": "Their auto-correct mistake appears in the earlier draft.",
+    "resultFlavorText": "Keyboard exposed the plot."
+  },
+  {
+    "title": "The Meme That Exposed Him",
+    "shortHook": "A meme reaction revealed who saw the secret thread first.",
+    "category": "Who leaked the plan?",
+    "difficulty": "medium",
+    "culpritMotive": "Shared the secret because the meme was too tempting.",
+    "coreClue": "Their meme caption repeats the private thread wording.",
+    "resultFlavorText": "Meme rights suspended."
+  },
+  {
+    "title": "The “Network Issue” Lie",
+    "shortHook": "No network, somehow full-speed reactions.",
+    "category": "Who faked being offline?",
+    "difficulty": "easy",
+    "culpritMotive": "Avoided replying while still reading everything.",
+    "coreClue": "Their reaction appears inside the claimed no-network window.",
+    "resultFlavorText": "Signal weak. Receipts strong."
+  },
+  {
+    "title": "The Group Name Sabotage",
+    "shortHook": "The group name changed and everyone acted brand new.",
+    "category": "Who changed the group name?",
+    "difficulty": "medium",
+    "culpritMotive": "Wanted to roast the group without owning it.",
+    "coreClue": "A system message places the rename right after their joke.",
+    "resultFlavorText": "Rename rights under review."
+  },
+  {
+    "title": "The Unsent Apology",
+    "shortHook": "An apology was typed, deleted, and accidentally quoted.",
+    "category": "Who deleted the message?",
+    "difficulty": "hard",
+    "culpritMotive": "Admitted guilt, then tried to take it back.",
+    "coreClue": "The quoted reply preserves the apology text.",
+    "resultFlavorText": "Delete button lost the case."
+  },
+  {
+    "title": "The Weekend Mega Drama",
+    "shortHook": "A cancelled plan, a fake screenshot, and one chaotic mastermind.",
+    "category": "Who cancelled at the last minute?",
+    "difficulty": "savage",
+    "culpritMotive": "Wanted the weekend plan to collapse so their other plan could win.",
+    "coreClue": "Three separate screenshots all point to the same early timestamp.",
+    "resultFlavorText": "Mega drama solved. Group chat recovering."
+  }
+]
